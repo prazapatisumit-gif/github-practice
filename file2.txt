@@ -1,0 +1,3 @@
+"feat: create about page"
+"fix: addressed some issues"
+"refactor: change code structure"
